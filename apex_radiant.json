@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "version": "2026.12.03",
+  "updated": "2026-12-03",
+  "enabled": true,
+  "items": [
+    {
+      "id": "radiant_1",
+      "name": "Restore",
+      "image_url": "https://github.com/lazarusph/Img/raw/refs/heads/main/IMG_20261124_143429.jpg",
+      "archive_url": "https://github.com/Mr-Nutcracker/ntx/releases/download/RadiantKits/Radiant.Kits.Backup.zip",
+      "sha256": "",
+      "upgradable_skin": "",
+      "restore": true,
+      "enabled": true
+    },
+    {
+      "id": "radiant_2",
+      "name": "Revenant of Roses",
+      "image_url": "https://raw.githubusercontent.com/Mr-Nutcracker/RadKits/refs/heads/main/alpha.png",
+      "archive_url": "https://github.com/Lioxmenthol/Auto/raw/refs/heads/main/uploads/!%20All%20Button%20Special/1789202711932_RADIANT%20KIT%20ALPHA.zip",
+      "sha256": "",
+      "upgradable_skin": "",
+      "restore": false,
+      "enabled": true
+    },
+    {
+      "id": "radiant_3",
+      "name": "Obsidian Blade",
+      "image_url": "https://raw.githubusercontent.com/Mr-Nutcracker/RadKits/refs/heads/main/alu.png",
+      "archive_url": "https://github.com/Mr-Nutcracker/ntx/releases/download/RadiantKits/Rad_Alucard_Nutx_Skin06.zip",
+      "sha256": "",
+      "upgradable_skin": "",
+      "restore": false,
+      "enabled": true
+    },
+    {
+      "id": "radiant_4",
+      "name": "King of Hell",
+      "image_url": "https://raw.githubusercontent.com/Mr-Nutcracker/RadKits/refs/heads/main/franco.png",
+      "archive_url": "https://github.com/Lioxmenthol/Auto/raw/refs/heads/main/uploads/!%20All%20Button%20Special/1789206534236_RADIANT%20KIT%20FRANCO%20LEGEND.zip",
+      "sha256": "",
+      "upgradable_skin": "",
+      "restore": false,
+      "enabled": true
+    },
+    {
+      "id": "radiant_5",
+      "name": "Galactic Vanguisher",
+      "image_url": "https://raw.githubusercontent.com/Mr-Nutcracker/RadKits/refs/heads/main/freya.png",
+      "archive_url": "https://github.com/Lioxmenthol/Auto/raw/refs/heads/main/uploads/!%20All%20Button%20Special/1789203206482_RADIANT%20KIT%20FREYA%20LEGEND.zip",
+      "sha256": "",
+      "upgradable_skin": "",
+      "restore": false,
+      "enabled": true
+    },
+    {
+      "id": "radiant_6",
+      "name": "Conqueror",
+      "image_url": "https://raw.githubusercontent.com/Mr-Nutcracker/RadKits/refs/heads/main/gord.png",
+      "archive_url": "https://github.com/Mr-Nutcracker/ntx/releases/download/RadiantKits/Rad_Mage_Nutx_Skin03.zip",
+      "sha256": "",
+      "upgradable_skin": "",
+      "restore": false,
+      "enabled": true
+    },
+    {
+      "id": "radiant_7",
+      "name": "Sovereign of Realms",
+      "image_url": "https://raw.githubusercontent.com/Mr-Nutcracker/RadKits/refs/heads/main/js.png",
+      "archive_url": "https://github.com/Lioxmenthol/Auto/raw/refs/heads/main/uploads/!%20All%20Button%20Special/1789203104338_RADIANT%20KIT%20JOHNSON%20LEGEND.zip",
+      "sha256": "",
+      "upgradable_skin": "",
+      "restore": false,
+      "enabled": true
+    },
+    {
+      "id": "radiant_8",
+      "name": "Divine Goddes",
+      "image_url": "https://raw.githubusercontent.com/Mr-Nutcracker/RadKits/refs/heads/main/lunox.png",
+      "archive_url": "https://github.com/Mr-Nutcracker/ntx/releases/download/RadiantKits/Rad_Balancemagic_Nutx_Skin08.zip",
+      "sha256": "",
+      "upgradable_skin": "",
+      "restore": false,
+      "enabled": true
+    },
+    {
+      "id": "radiant_9",
+      "name": "Codename - Storm",
+      "image_url": "https://raw.githubusercontent.com/Mr-Nutcracker/RadKits/refs/heads/main/saber.png",
+      "archive_url": "https://github.com/Lioxmenthol/Auto/raw/refs/heads/main/uploads/!%20All%20Button%20Special/1789202616112_RADIANT%20KIT%20SABER%20LEGEND.zip",
+      "sha256": "",
+      "upgradable_skin": "",
+      "restore": false,
+      "enabled": true
+    }
+  ]
+}

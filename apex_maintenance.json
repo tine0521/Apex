@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "maintenance": false,
+  "message": "ApeX / FX is available.",
+  "features": {
+    "skins": true,
+    "preparation": true,
+    "custom_skins": true,
+    "upgrade_skins": true,
+    "radiant": true,
+    "fx_vault": false,
+    "local_installer": true,
+    "archive_generator": true
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "version": "2026.12.03",
+  "updated": "2026-12-03",
+  "tags": [
+    {
+      "id": "aspirant",
+      "name": "Aspirant",
+      "image_url": "https://github.com/lazarusph/Img/raw/refs/heads/main/Picsart_26-06-22_14-01-22-803.png"
+    },
+    {
+      "id": "elite",
+      "name": "Elite",
+      "image_url": "https://github.com/zetsuya05/january_2026/raw/refs/heads/main/logo-skin-elite-png.png"
+    },
+    {
+      "id": "epic",
+      "name": "Epic",
+      "image_url": "https://github.com/lazarusph/Img/raw/refs/heads/main/Picsart_26-06-21_10-22-00-594.png"
+    },
+    {
+      "id": "legend",
+      "name": "Legend",
+      "image_url": "https://github.com/lazarusph/Img/raw/refs/heads/main/Picsart_26-06-21_10-22-13-464.png"
+    },
+    {
+      "id": "lightborn",
+      "name": "Lightborn",
+      "image_url": "https://github.com/lazarusph/Img/raw/refs/heads/main/Picsart_26-06-22_14-01-09-410.png"
+    }
+  ]
+}

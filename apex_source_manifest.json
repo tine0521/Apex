@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-03",
+  "counts": {
+    "heroes": 130,
+    "skins": 897,
+    "skin_archives_enabled": 897,
+    "preparation_items": 76,
+    "custom_heroes": 67,
+    "custom_skins": 174,
+    "upgrade_items": 359,
+    "radiant_items": 9,
+    "fx_reference_items": 807
+  },
+  "important": [
+    "Archive files remain hosted by their original public sources; this pack does not re-host game assets.",
+    "SHA-256 fields are blank because upstream files can change. Add hashes only after pinning files you control.",
+    "The current ApeX build reads apex_catalog.json. Other module files are prepared for the next UI/runtime update.",
+    "FX Vault source entries contain names only and are intentionally disabled until archive URLs are supplied."
+  ]
+}

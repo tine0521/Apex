@@ -1,0 +1,44 @@
+{
+  "schema": 2,
+  "version": "2026.12.03",
+  "updated": "2026-12-03",
+  "endpoints": {
+    "catalog": "https://raw.githubusercontent.com/tine0521/Apex/main/apex_catalog.json",
+    "preparation": "https://raw.githubusercontent.com/tine0521/Apex/main/apex_preparation.json",
+    "custom": "https://raw.githubusercontent.com/tine0521/Apex/main/apex_custom.json",
+    "upgrade": "https://raw.githubusercontent.com/tine0521/Apex/main/apex_upgrade.json",
+    "radiant": "https://raw.githubusercontent.com/tine0521/Apex/main/apex_radiant.json",
+    "fx_vault": "https://raw.githubusercontent.com/tine0521/Apex/main/apex_fx_vault.json",
+    "tags": "https://raw.githubusercontent.com/tine0521/Apex/main/apex_tags.json",
+    "maintenance": "https://raw.githubusercontent.com/tine0521/Apex/main/apex_maintenance.json"
+  },
+  "supported_packages": [
+    {
+      "name": "MLBB Global",
+      "package": "com.mobile.legends"
+    },
+    {
+      "name": "MLBB US",
+      "package": "com.mobile.legends.usa"
+    },
+    {
+      "name": "MLBB Xiaomi",
+      "package": "com.mobilelegends.mi"
+    },
+    {
+      "name": "MLBB India",
+      "package": "com.mobiin.gp"
+    },
+    {
+      "name": "MLBB Vietnam",
+      "package": "com.vng.mlbbvn"
+    }
+  ],
+  "archive_policy": {
+    "https_only": true,
+    "max_archive_bytes": 1073741824,
+    "max_archive_entries": 4096,
+    "require_sha256_when_present": true,
+    "prepared_archives_use_id_adaptation": false
+  }
+}

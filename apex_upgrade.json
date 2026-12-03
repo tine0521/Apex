@@ -1,0 +1,4215 @@
+{
+  "schema": 1,
+  "version": "2026.12.03",
+  "updated": "2026-12-03",
+  "heroes": [
+    {
+      "id": "aamon",
+      "name": "Aamon",
+      "items": [
+        {
+          "id": "Aamon_1",
+          "name": "Night's Edge",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/3a/Hero1092-portrait.png/revision/latest?cb=20220525170510",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/JhoweeMylab/Assassin-Backup@main/Aamon%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Aamon_2",
+          "name": "Noble Crest",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Hero1093-portrait.png/revision/latest?cb=20220628175950",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/JhoweeMylab/Assassin-Backup@main/Aamon%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "akai",
+      "name": "Akai",
+      "items": [
+        {
+          "id": "Akai_2",
+          "name": "Akazonae Samurai",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/39/Hero094-portrait.png/revision/latest?cb=20220525164515",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/azizboy2007/ZongHubSCRIPT/main/AKAI%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Akai_3",
+          "name": "Stream Recluse",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/80/Hero096-portrait.png/revision/latest?cb=20220525164517",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/azizboy2007/ZongHubSCRIPT/main/AKAI%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Akai_1",
+          "name": "Summer Party",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/c6/Hero092-portrait.png/revision/latest?cb=20220525164513",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/azizboy2007/ZongHubSCRIPT/main/AKAI%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "aldous",
+      "name": "Aldous",
+      "items": [
+        {
+          "id": "Aldous_1",
+          "name": "Blazing Force",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/72/Hero646-portrait.png/revision/latest?cb=20220525165623",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/zmaxph/fighter@main/aldous%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Aldous_2",
+          "name": "Death",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/9c/Hero643-portrait.png/revision/latest?cb=20220525165620",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/zmaxph/fighter@main/aldous%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Aldous_5",
+          "name": "King of Supermacy",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/96/Hero645-portrait.png/revision/latest?cb=20220525165622",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/FIGHTER-SHIROTOOLS@main/ALDOUS%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Aldous_3",
+          "name": "Red Mantle",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/38/Hero642-portrait.png/revision/latest?cb=20220525165619",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/zmaxph/fighter@main/aldous%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Aldous_4",
+          "name": "The Insentient",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/0e/Hero644-portrait.png/revision/latest?cb=20220525165621",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/zmaxph/fighter@main/aldous%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "alice",
+      "name": "Alice",
+      "items": [
+        {
+          "id": "Alice_3",
+          "name": "Divine Owl",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d6/Hero044-portrait.png/revision/latest?cb=20220525164350",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/Mexica23/April_2026_3/main/alice_backup_sts.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Alice_1",
+          "name": "Spirit Woman",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/53/Hero042-portrait.png/revision/latest?cb=20220525164349",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/june-2024@main/Alice%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Alice_2",
+          "name": "Steam Glider",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/4e/Hero045-portrait.png/revision/latest?cb=20220525164352",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/Mexica23/April_2026_3/main/alice_backup_sts.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "alpha",
+      "name": "Alpha",
+      "items": [
+        {
+          "id": "Alpha_3",
+          "name": "Crimson Warrior",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Hero285-portrait.png/revision/latest?cb=20220525164922",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/june-2024@main/alpha%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Alpha_1",
+          "name": "Fierce Dragon",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/23/Hero283-portrait.png/revision/latest?cb=20220525164920",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/june-2024@main/alpha%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Alpha_2",
+          "name": "Sea Gladiator",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/79/Hero284-portrait.png/revision/latest?cb=20220525164921",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/june-2024@main/alpha%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Alpha_4",
+          "name": "Star Enforcer",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/40/Hero287-portrait.png/revision/latest?cb=20230805043831",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/june-2024@main/alpha%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "alucard",
+      "name": "Alucard",
+      "items": [
+        {
+          "id": "Alucard_7",
+          "name": "Demon's Bane",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/51/Hero100711-portrait.png/revision/latest/scale-to-width-down/150?cb=20241123045033",
+          "background_url": "",
+          "archive_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/01/Hero071-portrait.png/revision/latest?cb=20240605132947",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Alucard_1",
+          "name": "Empire Agent",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/14/Hero078-portrait.png/revision/latest?cb=20220525164443",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/june-2024@main/alucard%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Alucard_3",
+          "name": "Fiery Inferno",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/36/Hero073-portrait.png/revision/latest?cb=20220525164437",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Alucard/Alucard%20s2/Alucard%20s2%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Alucard_6",
+          "name": "Lightborn - Striker",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/13/Hero079-portrait.png/revision/latest?cb=20220920090132",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Alucard/Alucard%20Lightborn/Alucard%20Lightborn%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Alucard_2",
+          "name": "Lone Hero",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/fe/Hero072-portrait.png/revision/latest?cb=20220525164436",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Alucard/Alucard%20Basic/Alucard%20Basic%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Alucard_5",
+          "name": "Romantic Fantasy",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/28/Hero076-portrait.png/revision/latest?cb=20220525164441",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Alucard/Alucard%20Valentines/Alucard%20Valentines%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Alucard_4",
+          "name": "Viscount",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/96/Hero075-portrait.png/revision/latest?cb=20220525164439",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Alucard/Alucard%20Starlight/Alucard%20Starlight%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "angela",
+      "name": "Angela",
+      "items": [
+        {
+          "id": "Angela_1",
+          "name": "Dove&Love",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f9/Hero552-portrait.png/revision/latest?cb=20220525165431",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/october-2023-marksman@main/angela%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Angela_2",
+          "name": "Scream Doll",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/eb/Hero555-portrait.png/revision/latest?cb=20220525165434",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/october-2023-marksman@main/angela%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Angela_3",
+          "name": "Shanghai Maiden",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/6d/Hero553-portrait.png/revision/latest?cb=20220525165432",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/october-2023-marksman@main/angela%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Angela_4",
+          "name": "Summer Vibes",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b1/Hero556-portrait.png/revision/latest?cb=20220525165435",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/october-2023-marksman@main/angela%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Angela_5",
+          "name": "V.E.N.O.M. Vespid",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/93/Hero554-portrait.png/revision/latest?cb=20220525165433",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/azizboy2007/ZongHubSCRIPT/main/ANGELA%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "argus",
+      "name": "Argus",
+      "items": [
+        {
+          "id": "Argus_2",
+          "name": "Catastrophe",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/1e/Hero454-portrait.png/revision/latest?cb=20220525165231",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/june-2024@main/argus%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Argus_4",
+          "name": "Dark Draconic",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e0/Hero453-portrait.png/revision/latest?cb=20220525165230",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/june-2024@main/argus%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Argus_1",
+          "name": "Light of Dawn",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/4c/Hero452-portrait.png/revision/latest?cb=20220525165229",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/june-2024@main/argus%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Argus_3",
+          "name": "Winged Nightmare",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Hero457-portrait.png/revision/latest?cb=20221118130656",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/june-2024@main/argus%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "arlott",
+      "name": "Arlott",
+      "items": [
+        {
+          "id": "Arlott_1",
+          "name": "Wandering Lance",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/db/Hero1202-portrait.png/revision/latest?cb=20230208125754",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/june-2024@main/arlott%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "atlas",
+      "name": "Atlas",
+      "items": [
+        {
+          "id": "Atlas_1",
+          "name": "Reactor Core",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/4f/Hero932-portrait.png/revision/latest?cb=20220525170223",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/TANK-SCEIPT-SHIROO@main/ATLAS%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "aulus",
+      "name": "Aulus",
+      "items": [
+        {
+          "id": "Aulus_1",
+          "name": "Barserker",
+          "tag": "Elite",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/49/Hero1082-portrait.png/revision/latest/scale-to-width-down/150?cb=20260604033730",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/june-2024/raw/main/aulos%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "items": [
+        {
+          "id": "Aurora_3",
+          "name": "Foxy Lady",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/bd/Hero364-portrait.png/revision/latest?cb=20220525165103",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Aurora/Aurora%20Lunar%20Fest/Aurora%20Lunar%20Fest%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Aurora_2",
+          "name": "Heartbreak Empress",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Hero363-portrait.png/revision/latest?cb=20240212112411",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Aurora/Aurora%20Starlight/Aurora%20Starlight%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Aurora_1",
+          "name": "Nature's Throne",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e5/Hero362-portrait.png/revision/latest?cb=20240212111012",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Aurora/Aurora%20Basic/Aurora%20Basic%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "badang",
+      "name": "Badang",
+      "items": [
+        {
+          "id": "Badang_1",
+          "name": "Ironfist",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/ea/Hero772-portrait.png/revision/latest?cb=20220525165818",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/JhoweeMylab/Fighter-Backup@main/Badang%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Badang_3",
+          "name": "Steel Arms",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/0c/Hero775-portrait.png/revision/latest/scale-to-width-down/150?cb=20250703151409",
+          "background_url": "",
+          "archive_url": "https://github.com/Maharlikoders/Mobile-Legends-Script/raw/main/Badang/Badang%20Default/Badang%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Badang_2",
+          "name": "Susanoo",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/09/Hero773-portrait.png/revision/latest?cb=20220525165819",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/JhoweeMylab/Fighter-Backup@main/Badang%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "balmond",
+      "name": "Balmond",
+      "items": [
+        {
+          "id": "Balmond_2",
+          "name": "Ghoul's Fury",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a9/Hero023-portrait.png/revision/latest?cb=20220525164302",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/Maharlikoders/random-files/main/02.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Balmond_1",
+          "name": "Power Source",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/cd/Hero022-portrait.png/revision/latest?cb=20220525164259",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/Maharlikoders/random-files/main/02.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Balmond_3",
+          "name": "Savage Hunter",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f6/Hero024-portrait.png/revision/latest?cb=20220525164306",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/Maharlikoders/random-files/main/02.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "barats",
+      "name": "Barats",
+      "items": [
+        {
+          "id": "Barats_1",
+          "name": "Armored Lizard",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/84/Hero992-portrait.png/revision/latest?cb=20220525170307",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-B-C-D@main/barats%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "baxia",
+      "name": "Baxia",
+      "items": [
+        {
+          "id": "Baxia_2",
+          "name": "Black Tortoise",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a6/Hero875-portrait.png/revision/latest/scale-to-width-down/150?cb=20241204075653",
+          "background_url": "",
+          "archive_url": "https://github.com/Maharlikoders/Mobile-Legends-Script/raw/main/Baxia/Baxia%20Default/Baxia%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Baxia_1",
+          "name": "Wild Totem",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/cf/Hero872-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525170056",
+          "background_url": "",
+          "archive_url": "https://github.com/Maharlikoders/Mobile-Legends-Script/raw/main/Baxia/Baxia%20Default/Baxia%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "beatrix",
+      "name": "Beatrix",
+      "items": [
+        {
+          "id": "Beatrix_2",
+          "name": "Blitz Attack",
+          "tag": "Elite",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/25/Hero1053-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525170422",
+          "background_url": "",
+          "archive_url": "https://github.com/Maharlikoders/Mobile-Legends-Script/raw/main/Beatrix/Beatrix%20Default/Beatrix%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Beatrix_3",
+          "name": "Space Agent",
+          "tag": "Starlight",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/02/Hero1054-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525170423",
+          "background_url": "",
+          "archive_url": "https://github.com/Maharlikoders/Mobile-Legends-Script/raw/main/Beatrix/Beatrix%20Default/Beatrix%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Beatrix_1",
+          "name": "X Factor",
+          "tag": "Normal",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/35/Hero1052-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525170421",
+          "background_url": "",
+          "archive_url": "https://github.com/Maharlikoders/Mobile-Legends-Script/raw/main/Beatrix/Beatrix%20Default/Beatrix%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "belerick",
+      "name": "Belerick",
+      "items": [
+        {
+          "id": "Belerick_2",
+          "name": "Emerald Guardian",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/36/Hero705-portrait.png/revision/latest?cb=20220525165735",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/azizboy2007/zong-patcher-v19/main/Belerick%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Belerick_3",
+          "name": "The Deep One",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/1e/Hero704-portrait.png/revision/latest?cb=20220525165734",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/azizboy2007/zong-patcher-v19/main/Belerick%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Belerick_1",
+          "name": "Tiger Claw",
+          "tag": "no",
+          "image_url": "https://cdn.jsdelivr.net/gh/Mexi23/JCGameUtility@main/belerick_basic.jpg",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/azizboy2007/zong-patcher-v19/main/Belerick%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Belerick_4",
+          "name": "Torch Guardian",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/2d/Hero703-portrait.png/revision/latest?cb=20220525165732",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/azizboy2007/zong-patcher-v19/main/Belerick%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "benedetta",
+      "name": "Benedetta",
+      "items": [
+        {
+          "id": "Benedetta_1",
+          "name": "Honor Blade",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/0f/Hero972-portrait.png/revision/latest?cb=20220525170253",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Benedetta/Benedetta%20Basic/Benedetta%20Basic%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Benedetta_2",
+          "name": "Moonblade",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/6a/Hero975-portrait.png/revision/latest?cb=20220525170256",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-B-C-D@main/benedetta%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Benedetta_4",
+          "name": "Quantum Edge",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/dc/Hero977-portrait.png/revision/latest?cb=20240314065930",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-B-C-D@main/benedetta%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Benedetta_3",
+          "name": "Street Blow",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/21/Hero973-portrait.png/revision/latest?cb=20220525170254",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-B-C-D@main/benedetta%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "brody",
+      "name": "Brody",
+      "items": [
+        {
+          "id": "Brody_3",
+          "name": "Lethal Fang",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f5/Hero1004-portrait.png/revision/latest?cb=20220525170321",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-B-C-D@main/Brody%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Brody_2",
+          "name": "Nameless Stray",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e9/Hero1002-portrait.png/revision/latest?cb=20220525170319",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Brody/Brody%20Basic/Brody%20Basic%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Brody_1",
+          "name": "Quantum Grip",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/33/Hero1006-portrait.png/revision/latest?cb=20230212035442",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-B-C-D@main/Brody%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "bruno",
+      "name": "Bruno",
+      "items": [
+        {
+          "id": "Bruno_3",
+          "name": "Best DJ",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e6/Hero123-portrait.png/revision/latest?cb=20220525164549",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-B-C-D@main/bruno%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Bruno_1",
+          "name": "Street Football",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b0/Hero124-portrait.png/revision/latest?cb=20220525164550",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-B-C-D@main/bruno%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Bruno_4",
+          "name": "Street Hype",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e8/Hero127-portrait.png/revision/latest/scale-to-width-down/150?cb=20240114091333",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June-2024-B-C-D/raw/main/bruno%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Bruno_5",
+          "name": "The Falcon",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/2a/Hero125-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525164551",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June-2024-B-C-D/raw/main/bruno%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Bruno_2",
+          "name": "Vanguard Elite",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/28/Hero122-portrait.png/revision/latest?cb=20220525164547",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-B-C-D@main/bruno%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "cecilion",
+      "name": "Cecilion",
+      "items": [
+        {
+          "id": "Cecilion_1",
+          "name": "Wisteria Count",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/db/Hero912-portrait.png/revision/latest?cb=20220525170158",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/MAGE-SHIROTOOLS@main/CECILLION%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "chou",
+      "name": "Chou",
+      "items": [
+        {
+          "id": "Chou_2",
+          "name": "Dragon Boy",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/be/Hero263-portrait.png/revision/latest?cb=20220525164851",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Chou/Chou%20Luckybox/Chou%20Luckybox%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Chou_6",
+          "name": "Furious Tiger",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/26/Hero265-portrait.png/revision/latest?cb=20220525164853",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Chou/Chou%20Special/Chou%20Special%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Chou_4",
+          "name": "Go Ballistic",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/Hero267-portrait.png/revision/latest?cb=20220525164855",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Chou/Chou%20Starlight/Chou%20Starlight%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Chou_3",
+          "name": "Hip-hop Boy",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/fa/Hero262-portrait.png/revision/latest?cb=20220719071254",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Chou/Chou%20Basic/Chou%20Basic%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Chou_1",
+          "name": "King of Muay Thai",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/af/Hero264-portrait.png/revision/latest?cb=20220525164852",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Chou/Chou%20Elite/Chou%20Elite%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Chou_5",
+          "name": "S.T.U.N. Chou",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/68/Hero269-portrait.png/revision/latest?cb=20220525164857",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Chou/Chou%20S.T.U.N/Chou%20STUN%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "items": [
+        {
+          "id": "Claude_1",
+          "name": "Blazing Trace",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/21/Hero658-portrait.png/revision/latest?cb=20241201052817",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-C@main/claude%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Claude_2",
+          "name": "Earth's Mightiest",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/2f/Hero657-portrait.png/revision/latest?cb=20220525165640",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-C@main/claude%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Claude_3",
+          "name": "Golden Bullet",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f9/Hero652-portrait.png/revision/latest?cb=20220525165635",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-C@main/claude%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Claude_4",
+          "name": "Lifeguard - claude",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/1e/Hero655-portrait.png/revision/latest?cb=20220525165638",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-C@main/claude%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "clint",
+      "name": "Clint",
+      "items": [
+        {
+          "id": "Clint_5",
+          "name": "Badminton Champion",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/1d/Hero135-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525164559",
+          "background_url": "",
+          "archive_url": "https://github.com/Maharlikoders/Mobile-Legends-Script/raw/main/Clint/Clint%20Default/Clint%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Clint_2",
+          "name": "Guns and Roses",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d5/Hero133-portrait.png/revision/latest?cb=20220525164557",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-C@main/clint%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Clint_6",
+          "name": "Operator CL",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b7/Hero138-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525164603",
+          "background_url": "",
+          "archive_url": "https://github.com/Maharlikoders/Mobile-Legends-Script/raw/main/Clint/Clint%20Default/Clint%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Clint_3",
+          "name": "Rock and Roll",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/39/Hero134-portrait.png/revision/latest?cb=20220525164558",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-C@main/clint%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Clint_1",
+          "name": "Sun n Sand",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/8a/Hero132-portrait.png/revision/latest?cb=20220525164557",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-C@main/clint%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Clint_4",
+          "name": "Witch Hunter",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b9/Hero136-portrait.png/revision/latest?cb=20220525164601",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-C@main/clint%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "cyclops",
+      "name": "Cyclops",
+      "items": [
+        {
+          "id": "Cyclops_1",
+          "name": "Exorcist Cyclops",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/05/Hero332-portrait.png/revision/latest?cb=20220525165023",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-C@main/cyclops%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Cyclops_2",
+          "name": "Super Adventurer",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/6d/Hero333-portrait.png/revision/latest?cb=20220525165024",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-C@main/cyclops%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Cyclops_3",
+          "name": "Zombie Bambino",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e4/Hero336-portrait.png/revision/latest?cb=20220525165030",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-C@main/cyclops%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "dyrroth",
+      "name": "Dyrroth",
+      "items": [
+        {
+          "id": "Dyrroth_2",
+          "name": "Ruins Scavenger",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a5/Hero854-portrait.png/revision/latest?cb=20220525170034",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-C@main/dyroth%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Dyrroth_1",
+          "name": "Scalebore",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/2c/Hero852-portrait.png/revision/latest?cb=20220525170032",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-C@main/dyroth%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Dyrroth_3",
+          "name": "V.E.N.O.M Cobra",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/1b/Hero856-portrait.png/revision/latest?cb=20220525170036",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/FIGHTER-SHIROTOOLS@main/DYROTH%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "edith",
+      "name": "Edith",
+      "items": [
+        {
+          "id": "Edith_1",
+          "name": "Celestial Safeguard",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/1a/Hero1112-portrait.png/revision/latest?cb=20220525170534",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/edith%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "esmeralda",
+      "name": "Esmeralda",
+      "items": [
+        {
+          "id": "Esmeralda_3",
+          "name": "Cleopatra",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/26/Hero815-portrait.png/revision/latest?cb=20220525165936",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/esme%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Esmeralda_1",
+          "name": "Poison Vine",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/70/Hero813-portrait.png/revision/latest?cb=20220525165934",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/esme%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Esmeralda_2",
+          "name": "Ruddy Dusk",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e8/Hero812-portrait.png/revision/latest?cb=20220525165933",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/esme%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "estes",
+      "name": "Estes",
+      "items": [
+        {
+          "id": "Estes_1",
+          "name": "Holy Priest",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a3/Hero342-portrait.png/revision/latest?cb=20220525165042",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/azizboy2007/SUPPORT-SHIROTOOLS/main/ESTES%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Estes_2",
+          "name": "White Crane",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b8/Hero344-portrait.png/revision/latest?cb=20220525165044",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/azizboy2007/SUPPORT-SHIROTOOLS/main/ESTES%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "eudora",
+      "name": "Eudora",
+      "items": [
+        {
+          "id": "Eudora_6",
+          "name": "Atomic Pop Eudora",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/14/Hero158-portrait.png/revision/latest/scale-to-width-down/150?cb=20230316133651",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/MageD@main/eudora_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Eudora_2",
+          "name": "Christmas Carnival - eudora",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/24/Hero153-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525164632",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/MageD@main/eudora_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Eudora_5",
+          "name": "Cosmic Voyage",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/2d/Hero157-portrait.png/revision/latest/scale-to-width-down/150?cb=20220724063929",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/MageD@main/eudora_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Eudora_4",
+          "name": "Countess Scarlet",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b0/Hero156-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525164635",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/MageD@main/eudora_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Eudora_1",
+          "name": "Flame Red Lips",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/68/Hero152-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525164631",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/MageD@main/eudora_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Eudora_3",
+          "name": "Vivo Selfie Goddess",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/26/Hero155-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525164634",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/MageD@main/eudora_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "fanny",
+      "name": "Fanny",
+      "items": [
+        {
+          "id": "Fanny_1",
+          "name": "Campus Youth",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/8f/Hero172-portrait.png/revision/latest?cb=20220525164702",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Fanny/Fanny%20Elite/Fanny%20Elite%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Fanny_6",
+          "name": "Christmas Carnival - Fanny",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a3/Hero178-portrait.png/revision/latest?cb=20220525164708",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/fanny%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Fanny_8",
+          "name": "Heart Afloat",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Hero101711-portrait.png/revision/latest?cb=20230212035453",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/fanny%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Fanny_7",
+          "name": "Imperial Warrior",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/95/Hero179-portrait.png/revision/latest?cb=20220525164709",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/fanny%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Fanny_3",
+          "name": "Lifeguard",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/7d/Hero176-portrait.png/revision/latest?cb=20220525164706",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Fanny/Fanny%20Special/Fanny%20Summer%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Fanny_5",
+          "name": "Lightborn - Ranger",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/5b/Hero177-portrait.png/revision/latest?cb=20220525164707",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Fanny/Fanny%20Lightborn/Fanny%20Lightborn%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Fanny_2",
+          "name": "Punk Princess",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/ef/Hero173-portrait.png/revision/latest?cb=20220525164703",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Fanny/Fanny%20s3/Fanny%20s3%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Fanny_4",
+          "name": "Royal Cavalry",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f4/Hero175-portrait.png/revision/latest?cb=20220525164705",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Fanny/Fanny%20Starlight/Fanny%20Starlight%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "floryn",
+      "name": "Floryn",
+      "items": [
+        {
+          "id": "Floryn_2",
+          "name": "Paw Power",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/eb/Hero1124-portrait.png/revision/latest?cb=20230212035445",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/SUPPORT-SHIROTOOLS@main/FLORYN%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Floryn_1",
+          "name": "Springtide",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a0/Hero1122-portrait.png/revision/latest?cb=20220525170547",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/SUPPORT-SHIROTOOLS@main/FLORYN%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "franco",
+      "name": "Franco",
+      "items": [
+        {
+          "id": "Franco_1",
+          "name": "Bone Crusher",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/86/Hero108-portrait.png/revision/latest?cb=20220525164529",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/franco%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Franco_2",
+          "name": "Locomotive",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f0/Hero104-portrait.png/revision/latest?cb=20220525164525",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/franco%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Franco_3",
+          "name": "Masterchef",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a8/Hero102-portrait.png/revision/latest?cb=20220525164523",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/franco%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "fredrinn",
+      "name": "Fredrinn",
+      "items": [
+        {
+          "id": "Fredrinn_2",
+          "name": "Jewel Connoisseur",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/92/Hero1173-portrait.png/revision/latest?cb=20221216103153",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/fredrinn%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Fredrinn_1",
+          "name": "Regal Renegade",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/6a/Hero1172-portrait.png/revision/latest?cb=20220807093441",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/fredrinn%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "freya",
+      "name": "Freya",
+      "items": [
+        {
+          "id": "Freya_5",
+          "name": "Beach Sweetheart",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/27/Hero224-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525164803",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June-2024-E-F/raw/main/freya%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Freya_3",
+          "name": "Christmas Carnival",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/3a/Hero227-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525164806",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June-2024-E-F/raw/main/freya%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Freya_1",
+          "name": "Dark Rose",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/06/Hero222-portrait.png/revision/latest?cb=20220525164801",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/freya%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Freya_2",
+          "name": "Dragon Hunter",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/80/Hero223-portrait.png/revision/latest?cb=20220525164802",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/freya%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Freya_8",
+          "name": "Gladiator",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/4a/Hero226-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525164805",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June-2024-E-F/raw/main/freya%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Freya_4",
+          "name": "Raven Shogun",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/19/Hero228-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525164807",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June-2024-E-F/raw/main/freya%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Freya_7",
+          "name": "S.A.B.E.R. Manhunter",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/5b/Hero229-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525164809",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June-2024-E-F/raw/main/freya%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Freya_6",
+          "name": "War Angel",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/36/Hero225-portrait.png/revision/latest/scale-to-width-down/150?cb=20250405154535",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June-2024-E-F/raw/main/freya%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "gatotkaca",
+      "name": "Gatotkaca",
+      "items": [
+        {
+          "id": "Gatotkaca_1",
+          "name": "Mighty Guardian",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/cf/Hero412-portrait.png/revision/latest?cb=20220525165155",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/gatot%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "gord",
+      "name": "Gord",
+      "items": [
+        {
+          "id": "Gord_3",
+          "name": "Christmas Carnival - gord",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d9/Hero233-portrait.png/revision/latest?cb=20220525164817",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Gord/Gord%20Christmas%20Carnival/Gord%20Christmas%20Carnival%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Gord_4",
+          "name": "Imperator Vitalis",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/Hero238-portrait.png/revision/latest/scale-to-width-down/150?cb=20250411101440",
+          "background_url": "",
+          "archive_url": "https://github.com/Maharlikoders/Mobile-Legends-Script/raw/main/Gord/Gord%20Default/Gord%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Gord_2",
+          "name": "New Baron",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/75/Hero236-portrait.png/revision/latest?cb=20220525164820",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Gord/Gord%20s21/Gord%20s21%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Gord_1",
+          "name": "Professor of Hell",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/7f/Hero232-portrait.png/revision/latest?cb=20220525164816",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Gord/Gord%20Basic/Gord%20Basic%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "granger",
+      "name": "Granger",
+      "items": [
+        {
+          "id": "Granger_2",
+          "name": "Bardic Whisper",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f6/Hero792-portrait.png/revision/latest?cb=20220525165840",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/granger%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Granger_3",
+          "name": "Biosoldier",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/01/Hero794-portrait.png/revision/latest?cb=20220525165843",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/granger%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Granger_1",
+          "name": "Doomsday Terminator",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/85/Hero793-portrait.png/revision/latest?cb=20220525165842",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/granger%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "grock",
+      "name": "Grock",
+      "items": [
+        {
+          "id": "Grock_3",
+          "name": "Codename: Rhino",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/63/Hero446-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525165223",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June-2024-E-F/raw/main/grock%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Grock_1",
+          "name": "Grave Guardian",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/63/Hero442-portrait.png/revision/latest/scale-to-width-down/150?cb=20260604050732",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June-2024-E-F/raw/main/grock%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Grock_4",
+          "name": "Iceland Golem",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/12/Hero445-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525165223",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June-2024-E-F/raw/main/grock%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Grock_2",
+          "name": "V.E.N.O.M. Monitor Lizard",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/6a/Hero444-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525165222",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June-2024-E-F/raw/main/grock%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "guinevere",
+      "name": "Guinevere",
+      "items": [
+        {
+          "id": "Guinevere_3",
+          "name": "Amethyst Dance",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/3f/Hero805-portrait.png/revision/latest?cb=20220525165913",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/guin%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Guinevere_4",
+          "name": "Elegant Butterfly",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/fb/Hero108010-portrait.png/revision/latest/scale-to-width-down/150?cb=20240114135706",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June-2024-E-F/raw/main/guin%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Guinevere_1",
+          "name": "Fleur de Bleau",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/83/Hero802-portrait.png/revision/latest?cb=20220525165903",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/guin%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Guinevere_5",
+          "name": "Lady Crane",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a7/Hero806-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525165916",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June-2024-E-F/raw/main/guin%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Guinevere_2",
+          "name": "Lotus",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Hero804-portrait.png/revision/latest?cb=20220525165909",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/guin%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Guinevere_6",
+          "name": "Sakura Wishes",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/14/Hero807-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525165920",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June-2024-E-F/raw/main/guin%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "gusion",
+      "name": "Gusion",
+      "items": [
+        {
+          "id": "Gusion_4",
+          "name": "Cyber Ops",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/82/Hero564-portrait.png/revision/latest?cb=20220525165446",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/gusion%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Gusion_6",
+          "name": "Dangerous Liaison",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/74/Hero565-portrait.png/revision/latest?cb=20220915121902",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/gusion%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Gusion_7",
+          "name": "Desert Spider",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/00/Hero105613-portrait.png/revision/latest?cb=20240619171236",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/ZongHubSCRIPT@main/Gusion%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Gusion_1",
+          "name": "Hairstylist",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/3f/Hero563-portrait.png/revision/latest?cb=20220525165444",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/gusion%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Gusion_2",
+          "name": "Moonlight Sonata",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/57/Hero562-portrait.png/revision/latest?cb=20220909095408",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/gusion%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Gusion_3",
+          "name": "Soul Revelation",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/26/Hero105610-portrait.png/revision/latest?cb=20220714031432",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/gusion%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Gusion_5",
+          "name": "V.E.N.O.M. Emperor Scorpion",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/3f/Hero566-portrait.png/revision/latest?cb=20220525165448",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June-2024-E-F@main/gusion%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "hanabi",
+      "name": "Hanabi",
+      "items": [
+        {
+          "id": "Hanabi_3",
+          "name": "Field Op",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/bc/Hero607-portrait.png/revision/latest?cb=20220525165527",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-H-I-J@main/hanabi%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Hanabi_4",
+          "name": "Fiery Moth",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/4d/Hero605-portrait.png/revision/latest?cb=20220525165525",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-H-I-J@main/hanabi%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Hanabi_2",
+          "name": "Resplendent Iris",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/be/Hero602-portrait.png/revision/latest?cb=20221216103133",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-H-I-J@main/hanabi%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Hanabi_1",
+          "name": "Viper",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/99/Hero603-portrait.png/revision/latest?cb=20220525165523",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-H-I-J@main/hanabi%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "hanzo",
+      "name": "Hanzo",
+      "items": [
+        {
+          "id": "Hanzo_2",
+          "name": "Insidous Tutor",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/29/Hero694-portrait.png/revision/latest?cb=20250117142005",
+          "background_url": "",
+          "archive_url": "",
+          "sha256": "",
+          "enabled": false
+        },
+        {
+          "id": "Hanzo_3",
+          "name": "The Pale Phantom",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/49/Hero692-portrait.png/revision/latest?cb=20250109154330",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/ZongHubSCRIPT@main/Hanzo%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Hanzo_1",
+          "name": "Undead King",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/51/Hero693-portrait.png/revision/latest?cb=20250117142003",
+          "background_url": "",
+          "archive_url": "",
+          "sha256": "",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "harith",
+      "name": "Harith",
+      "items": [
+        {
+          "id": "Harith_1",
+          "name": "Fashion Expert",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a1/Hero734-portrait.png/revision/latest?cb=20220525165756",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Harith/Harith%20515/Harith%20515%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Harith_4",
+          "name": "Lightborn - Inspirer",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/51/Hero735-portrait.png/revision/latest?cb=20220525165757",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/Maharlikoders/Mobile-Legends-Script/main/Harith/Harith%20Lighborn/Harith%20Lighborn.json",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Harith_2",
+          "name": "Savannah Cat",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/8b/Hero732-portrait.png/revision/latest?cb=20220525165754",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/WarlitoTools2024/Mage@main/Harith%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Harith_3",
+          "name": "Stardust",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/ec/Hero733-portrait.png/revision/latest?cb=20220525165755",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Harith/Harith%20Elite/Harith%20Elite%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "harley",
+      "name": "Harley",
+      "items": [
+        {
+          "id": "Harley_1",
+          "name": "Naughty Joker",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/35/Hero422-portrait.png/revision/latest?cb=20220525165202",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-H-I-J@main/harley%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Harley_2",
+          "name": "Pulsar Prodigy",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/ba/Hero428-portrait.png/revision/latest?cb=20220915122657",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-H-I-J@main/harley%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Harley_3",
+          "name": "Royal Magister",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/ef/Hero423-portrait.png/revision/latest?cb=20220525165203",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-H-I-J@main/harley%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "hayabusa",
+      "name": "Hayabusa",
+      "items": [
+        {
+          "id": "Hayabusa_4",
+          "name": "Biological Weapon",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/40/Hero217-portrait.png/revision/latest?cb=20220525164756",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-H-I-J@main/haya%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Hayabusa_1",
+          "name": "Future Enforcer",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/59/Hero213-portrait.png/revision/latest?cb=20220525164752",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-H-I-J@main/haya%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Hayabusa_6",
+          "name": "Shadow of Obscurity",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/79/Hero216-portrait.png/revision/latest?cb=20220525164755",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/ZongHubSCRIPT@main/Haya%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Hayabusa_3",
+          "name": "Spacetime Shadow",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/6f/Hero212-portrait.png/revision/latest?cb=20220525164751",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-H-I-J@main/haya%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Hayabusa_5",
+          "name": "Sushi Master",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/30/Hero214-portrait.png/revision/latest?cb=20220628175954",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-H-I-J@main/haya%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Hayabusa_2",
+          "name": "Techie Ninja",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e2/Hero219-portrait.png/revision/latest?cb=20221118130654",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-H-I-J@main/haya%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "helcurt",
+      "name": "Helcurt",
+      "items": [
+        {
+          "id": "Helcurt_2",
+          "name": "Exoracial Executer",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/76/Hero512-portrait.png/revision/latest?cb=20240524095044",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-H-I-J@main/helcurt%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Helcurt_1",
+          "name": "Ice Scythe",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/83/Hero513-portrait.png/revision/latest?cb=20220525165334",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-H-I-J@main/helcurt%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "irithel",
+      "name": "Irithel",
+      "items": [
+        {
+          "id": "Irithel_3",
+          "name": "Hellfire",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/30/Hero433-portrait.png/revision/latest?cb=20220525165212",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-ad-ons@main/irithel%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Irithel_2",
+          "name": "Nightarrow",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/21/Hero434-portrait.png/revision/latest?cb=20220525165213",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-ad-ons@main/irithel%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Irithel_1",
+          "name": "Silver Cyclone",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d1/Hero432-portrait.png/revision/latest?cb=20220525165211",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-ad-ons@main/irithel%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "jawhead",
+      "name": "Jawhead",
+      "items": [
+        {
+          "id": "Jawhead_1",
+          "name": "Foo Quarterback",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/09/Hero544-portrait.png/revision/latest?cb=20220525165414",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Jawhead/Jawhead%20Elite/Jawhead%20Elite%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Jawhead_2",
+          "name": "Girl Scout",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/5e/Hero542-portrait.png/revision/latest?cb=20220525165412",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-H-I-J@main/jawhead%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Jawhead_3",
+          "name": "The Nutcracker",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/1d/Hero545-portrait.png/revision/latest?cb=20220525165416",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Jawhead/Jawhead%20Special/Jawhead%20Special%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "johnson",
+      "name": "Johnson",
+      "items": [
+        {
+          "id": "Johnson_3",
+          "name": "Death Ride",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/18/Hero326-portrait.png/revision/latest?cb=20220525165018",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/TANK-SHIROTOOLS@main/JOHNSON%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Johnson_1",
+          "name": "Fire Chief",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/97/Hero322-portrait.png/revision/latest?cb=20220525165011",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-H-I-J@main/johnson%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Johnson_2",
+          "name": "Jeepney Racer",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/cf/Hero324-portrait.png/revision/latest?cb=20220525165016",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/TANK-SHIROTOOLS@main/JOHNSON%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Johnson_5",
+          "name": "S.A.B.E.R. Automata",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/81/Hero323-portrait.png/revision/latest?cb=20220525165012",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/TANK-SHIROTOOLS@main/JOHNSON%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Johnson_4",
+          "name": "Starblazer",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/02/Hero328-portrait.png/revision/latest?cb=20230917045307",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/TANK-SHIROTOOLS@main/JOHNSON%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "julian",
+      "name": "Julian",
+      "items": [
+        {
+          "id": "Julian_2",
+          "name": "Meowkin Tracker",
+          "tag": "no",
+          "image_url": "https://cdn.jsdelivr.net/gh/Mexi23/AugustUpdate@main/cutout-1756031794.png",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/Mexica23/April_skins/main/julian_allBackuo.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Julian_1",
+          "name": "Silent Edge",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/de/Hero1162-portrait.png/revision/latest?cb=20220525170651",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-H-I-J@main/julian%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "kagura",
+      "name": "Kagura",
+      "items": [
+        {
+          "id": "Kagura_2",
+          "name": "Cherry Witch",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/18/Hero253-portrait.png/revision/latest?cb=20220525164841",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/kagura%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Kagura_7",
+          "name": "Dragon Maiden",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/fd/Hero255-portrait.png/revision/latest/scale-to-width-down/150?cb=20260603014101",
+          "background_url": "",
+          "archive_url": "https://github.com/Maharlikoders/Mobile-Legends-Script/raw/main/Kagura/Kagura%20Default/Kagura%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Kagura_1",
+          "name": "Flower Season",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/00/Hero252-portrait.png/revision/latest?cb=20220525164840",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/kagura%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Kagura_6",
+          "name": "Jade Blossom",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/07/Hero102510-portrait.png/revision/latest/scale-to-width-down/150?cb=20240923124144",
+          "background_url": "",
+          "archive_url": "https://github.com/Maharlikoders/Mobile-Legends-Script/raw/main/Kagura/Kagura%20Default/Kagura%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Kagura_8",
+          "name": "Lady Parasol",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/78/Hero102511-portrait.png/revision/latest/scale-to-width-down/150?cb=20260602040257",
+          "background_url": "",
+          "archive_url": "https://github.com/Maharlikoders/Mobile-Legends-Script/raw/main/Kagura/Kagura%20Default/Kagura%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Kagura_3",
+          "name": "Rainy Walk",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d5/Hero256-portrait.png/revision/latest?cb=20220525164844",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/kagura%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Kagura_4",
+          "name": "Summer Festival",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/0a/Hero254-portrait.png/revision/latest?cb=20220628175959",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/kagura%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Kagura_5",
+          "name": "Water Lily",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/54/Hero257-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525164845",
+          "background_url": "",
+          "archive_url": "https://github.com/Maharlikoders/Mobile-Legends-Script/raw/main/Kagura/Kagura%20Default/Kagura%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "kalea",
+      "name": "Kalea",
+      "items": [
+        {
+          "id": "Kalea_1",
+          "name": "Shimmering Waves",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/60/Hero1282-portrait.png/revision/latest?cb=20250307123931",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/April-2025@main/kalea%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "karina",
+      "name": "Karina",
+      "items": [
+        {
+          "id": "Karina_2",
+          "name": "Black Pearl",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/04/Hero084-portrait.png/revision/latest?cb=20220525164457",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/Zong-Patcher-V10@main/Karina%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Karina_4",
+          "name": "Blood Moon",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a7/Hero089-portrait.png/revision/latest?cb=20220525164502",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/Zong-Patcher-V10@main/Karina%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Karina_1",
+          "name": "Phantom Blade",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d3/Hero082-portrait.png/revision/latest?cb=20220525164455",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/Zong-Patcher-V10@main/Karina%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Karina_3",
+          "name": "Spider Lily",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/31/Hero085-portrait.png/revision/latest?cb=20220525164458",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/Zong-Patcher-V10@main/Karina%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "karrie",
+      "name": "Karrie",
+      "items": [
+        {
+          "id": "Karrie_2",
+          "name": "Bladed Mantis",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/4c/Hero403-portrait.png/revision/latest?cb=20220525165145",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/Mm@main/karrie_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Karrie_3",
+          "name": "Dragon Queen",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e7/Hero404-portrait.png/revision/latest?cb=20220525165146",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/Mm@main/karrie_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Karrie_4",
+          "name": "Jester",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/17/Hero405-portrait.png/revision/latest?cb=20220525165147",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/Mm@main/karrie_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Karrie_1",
+          "name": "Rising Star",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/ee/Hero402-portrait.png/revision/latest?cb=20220525165144",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/Mm@main/karrie_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Karrie_5",
+          "name": "Wheel of Justice",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a6/Hero409-portrait.png/revision/latest?cb=20220525165151",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/Mm@main/karrie_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "khaleed",
+      "name": "Khaleed",
+      "items": [
+        {
+          "id": "Khaleed_2",
+          "name": "Crescent Scimitar",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/99/Hero983-portrait.png/revision/latest?cb=20220525170302",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/khaleed%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Khaleed_1",
+          "name": "Prince of Sand",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/5f/Hero982-portrait.png/revision/latest?cb=20220525170301",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/khaleed%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "khufra",
+      "name": "Khufra",
+      "items": [
+        {
+          "id": "Khufra_2",
+          "name": "Apophis",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/db/Hero783-portrait.png/revision/latest?cb=20220525165826",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/khufra%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Khufra_1",
+          "name": "Desert Owl",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/74/Hero782-portrait.png/revision/latest?cb=20220525165825",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/khufra%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Khufra_3",
+          "name": "Gentleman Thief",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/79/Hero784-portrait.png/revision/latest?cb=20220525165827",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/khufra%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Khufra_4",
+          "name": "Iron Hook",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/05/Hero787-portrait.png/revision/latest?cb=20230316133740",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/TankD@main/khufra_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "kimmy",
+      "name": "Kimmy",
+      "items": [
+        {
+          "id": "Kimmy_2",
+          "name": "Bio Frontier",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/38/Hero713-portrait.png/revision/latest?cb=20220525165740",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Kimmy/Kimmy%20Starlight/Kimmy%20Starlight%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Kimmy_3",
+          "name": "Charge Leader",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/4f/Hero715-portrait.png/revision/latest?cb=20220525165742",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Kimmy/Kimmy%20Special%20-%20Charge%20Leader/Kimmy%20Special%20-%20Charge%20Leader%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Kimmy_4",
+          "name": "Frost Wing",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/62/Hero716-portrait.png/revision/latest?cb=20220525165743",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/kimmy%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Kimmy_6",
+          "name": "High Seas Cadet",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/96/Hero719-portrait.png/revision/latest/scale-to-width-down/150?cb=20241017120358",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Kimmy/Kimmy%20Elite/Kimmy%20Elite%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Kimmy_5",
+          "name": "Rising Nova",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/7f/Hero718-portrait.png/revision/latest/scale-to-width-down/150?cb=20240114132958",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Kimmy/Kimmy%20Special%20-%20Rising%20Nova/Kimmy%20Special%20-%20Rising%20Nova%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Kimmy_1",
+          "name": "Steam Researcher",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/80/Hero712-portrait.png/revision/latest?cb=20220525165739",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Kimmy/Kimmy%20Basic/Kimmy%20Basic%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "lancelot",
+      "name": "Lancelot",
+      "items": [
+        {
+          "id": "Lancelot_1",
+          "name": "Bren. Esports",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/32/Hero479-portrait.png/revision/latest?cb=20220525165252",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Lancelot/Lancelot%20Champion/Lancelot%20Champion%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lancelot_7",
+          "name": "Christmas Carnival - Lancelot",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/4f/Hero473-portrait.png/revision/latest?cb=20220525165246",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Lancelot/Lancelot%20Christmas/Lancelot%20Christmas%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lancelot_6",
+          "name": "Dark Earl",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b1/Hero475-portrait.png/revision/latest?cb=20220525165248",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/lance%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lancelot_2",
+          "name": "Empyrean Flame",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/25/Hero104710-portrait.png/revision/latest?cb=20220804115345",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Lancelot/Lancelot%20Dragon%20Tamer/Lancelot%20Dragon%20Tamer%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lancelot_4",
+          "name": "Floral Knight",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/3a/Hero477-portrait.png/revision/latest?cb=20220525165250",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/lance%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lancelot_3",
+          "name": "Marques of Blades",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/05/Hero104711-portrait.png/revision/latest?cb=20230917045336",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/lance%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lancelot_5",
+          "name": "Masked Knight",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/fb/Hero472-portrait.png/revision/latest?cb=20220525165245",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/lance%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "lapu-lapu",
+      "name": "Lapu-Lapu",
+      "items": [
+        {
+          "id": "Lapu-Lapu_1",
+          "name": "Ancestral Blade",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/ad/Hero372-portrait.png/revision/latest?cb=20220525165115",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/lapu%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lapu-Lapu_2",
+          "name": "Imperial Champion",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/ea/Hero373-portrait.png/revision/latest?cb=20220525165116",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/lapu%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lapu-Lapu_3",
+          "name": "Son of the Wild",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/75/Hero376-portrait.png/revision/latest?cb=20230317102332",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/lapu%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lapu-Lapu_5",
+          "name": "Special Force",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f3/Hero375-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525165118",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June2024-K-L-M/raw/main/lapu%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lapu-Lapu_4",
+          "name": "Vulcan",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/da/Hero374-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525165117",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June2024-K-L-M/raw/main/lapu%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "layla",
+      "name": "Layla",
+      "items": [
+        {
+          "id": "Layla_2",
+          "name": "Bunny Babe",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/56/Hero183-portrait.png/revision/latest?cb=20220525164720",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/rahasia55/AG-BACKUP1/master/backup%20layla.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Layla_3",
+          "name": "Classic Malefic Gunner",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/22/Hero186-portrait.png/revision/latest?cb=20220525164723",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/lanz132/MM-UPGRADE@main/LAYLA_BACK_UP.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Layla_1",
+          "name": "Green Flash",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/18/Hero182-portrait.png/revision/latest?cb=20220525164719",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/rahasia55/AG-BACKUP1/master/backup%20layla.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "leomord",
+      "name": "Leomord",
+      "items": [
+        {
+          "id": "Leomord_2",
+          "name": "Frostborn Paladin",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/34/Hero673-portrait.png/revision/latest?cb=20220525165656",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/leo%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Leomord_1",
+          "name": "Hell Knight",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f1/Hero672-portrait.png/revision/latest?cb=20220628173711",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/leo%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Leomord_3",
+          "name": "Jack-o'-lantern",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/83/Hero676-portrait.png/revision/latest?cb=20220525165738",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/leo%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "lesley",
+      "name": "Lesley",
+      "items": [
+        {
+          "id": "Lesley_3",
+          "name": "Cheergunner",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/32/Hero534-portrait.png/revision/latest?cb=20220525165402",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/lesley%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lesley_4",
+          "name": "Dangerous Love",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/fa/Hero536-portrait.png/revision/latest?cb=20220915121813",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/lesley%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lesley_2",
+          "name": "General Rosa",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a8/Hero533-portrait.png/revision/latest?cb=20220525165401",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/lesley%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lesley_5",
+          "name": "Lethal Lady",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/04/Hero538-portrait.png/revision/latest?cb=20220525165407",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/lesley%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lesley_1",
+          "name": "Royal Musketeer",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/bf/Hero532-portrait.png/revision/latest?cb=20220824141746",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/lesley%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "ling",
+      "name": "Ling",
+      "items": [
+        {
+          "id": "Ling_4",
+          "name": "Cosmo Guard",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e1/Hero845-portrait.png/revision/latest?cb=20220525170019",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/rahasia55/AG-BACKUP1/master/backup%20ling.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Ling_2",
+          "name": "Fiery Dance",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/be/Hero842-portrait.png/revision/latest?cb=20240619154306",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/rahasia55/AG-BACKUP1/master/backup%20ling.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Ling_1",
+          "name": "Night Shade",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/57/Hero844-portrait.png/revision/latest?cb=20220525170017",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/rahasia55/AG-BACKUP1/master/backup%20ling.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Ling_3",
+          "name": "Street Funk",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/0d/Hero843-portrait.png/revision/latest?cb=20220525170016",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/rahasia55/AG-BACKUP1/master/backup%20ling.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "lukas",
+      "name": "Lukas",
+      "items": [
+        {
+          "id": "Lukas_1",
+          "name": "Ardent Roar",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a0/Hero1272-portrait.png/revision/latest?cb=20240922103748",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/ZongHubSCRIPT@main/LUCAS%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "lunox",
+      "name": "Lunox",
+      "items": [
+        {
+          "id": "Lunox_3",
+          "name": "Ash Blossom",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/8f/Hero684-portrait.png/revision/latest?cb=20220525165715",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/lunox%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lunox_1",
+          "name": "Bloody Mary",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/06/Hero682-portrait.png/revision/latest?cb=20220525165713",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/lunox%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lunox_2",
+          "name": "Cosmic Harmony",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/12/Hero683-portrait.png/revision/latest?cb=20220525165714",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/lunox%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "luo-yi",
+      "name": "Luo Yi",
+      "items": [
+        {
+          "id": "Luo Yi_3",
+          "name": "Dawning Future",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/8b/Hero964-portrait.png/revision/latest/scale-to-width-down/150?cb=20221111133616",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/MageD@main/luo_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Luo Yi_5",
+          "name": "Oracle of Sol",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/06/Hero967-portrait.png/revision/latest/scale-to-width-down/150?cb=20230514163426",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/MageD@main/luo_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Luo Yi_4",
+          "name": "Siren Priestess",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/65/Hero965-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525170248",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/MageD@main/luo_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Luo Yi_2",
+          "name": "Tenko",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e2/Hero963-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525170246",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/MageD@main/luo_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Luo Yi_1",
+          "name": "Yin-yang Mage",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/46/Hero962-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525170244",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/MageD@main/luo_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "lylia",
+      "name": "Lylia",
+      "items": [
+        {
+          "id": "Lylia_3",
+          "name": "Future Star",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/4e/Hero864-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525170050",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June2024-K-L-M/raw/main/lylia%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lylia_4",
+          "name": "Haunted Doll",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/69/Hero865-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525170051",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June2024-K-L-M/raw/main/lylia%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lylia_5",
+          "name": "Phantasmal Revelry",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/33/Hero869-portrait.png/revision/latest/scale-to-width-down/150?cb=20251211050105",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June2024-K-L-M/raw/main/lylia%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lylia_1",
+          "name": "School Idol",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b2/Hero862-portrait.png/revision/latest?cb=20220525170048",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/rahasia55/AG-BACKUP1@master/backup%20lilya.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Lylia_2",
+          "name": "Star Student",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/68/Hero863-portrait.png/revision/latest?cb=20220525170049",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/rahasia55/AG-BACKUP1@master/backup%20lilya.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "martis",
+      "name": "Martis",
+      "items": [
+        {
+          "id": "Martis_3",
+          "name": "Deathrock",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/eb/Hero586-portrait.png/revision/latest?cb=20220525165510",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/martis%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Martis_2",
+          "name": "Searing Maw",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/13/Hero583-portrait.png/revision/latest?cb=20220525165507",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/martis%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Martis_1",
+          "name": "Tyrant",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/7b/Hero582-portrait.png/revision/latest?cb=20220525165506",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/martis%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "masha",
+      "name": "Masha",
+      "items": [
+        {
+          "id": "Masha_2",
+          "name": "Spirited Gauntlet",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/bf/Hero885-portrait.png/revision/latest?cb=20220525170111",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/masha%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Masha_1",
+          "name": "Winter Guard",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/14/Hero882-portrait.png/revision/latest?cb=20220525170108",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/masha%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "melissa",
+      "name": "Melissa",
+      "items": [
+        {
+          "id": "Melissa_1",
+          "name": "Twinge Weaver",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b4/Hero1142-portrait.png/revision/latest?cb=20220525170622",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/melissa%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "minsithar",
+      "name": "Minsithar",
+      "items": [
+        {
+          "id": "Minsithar_1",
+          "name": "King of War",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/54/Hero742-portrait.png/revision/latest?cb=20230317100603",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/minsi%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "miya",
+      "name": "Miya",
+      "items": [
+        {
+          "id": "Miya_1",
+          "name": "Burning Bow",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/8f/Hero012-portrait.png/revision/latest?cb=20220525164206",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/october-2023-marksman@main/miya%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Miya_2",
+          "name": "Captain Thorns",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/05/Hero014-portrait.png/revision/latest?cb=20220525164219",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/october-2023-marksman@main/miya%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Miya_8",
+          "name": "Christmas Carnival - Miya",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/67/Hero013-portrait.png/revision/latest?cb=20220525164212",
+          "background_url": "",
+          "archive_url": "https://",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Miya_6",
+          "name": "Honor",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/09/Hero015-portrait.png/revision/latest?cb=20220525164225",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/azizboy2007/MARKSMAN-SHIRO/main/MIYA%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Miya_3",
+          "name": "Jungle Ranger",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/3e/Hero019-portrait.png/revision/latest?cb=20220525164245",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/october-2023-marksman@main/miya%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Miya_4",
+          "name": "Moon Priestess",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/40/Hero100110-portrait.png/revision/latest?cb=20220224220136",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/october-2023-marksman@main/miya%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Miya_5",
+          "name": "Suzuhime",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d2/Hero018-portrait.png/revision/latest?cb=20220525164240",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/azizboy2007/MARKSMAN-SHIRO/main/MIYA%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Miya_7",
+          "name": "Sweet Fantasy",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a1/Hero017-portrait.png/revision/latest?cb=20220525164235",
+          "background_url": "",
+          "archive_url": "https://",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "moskov",
+      "name": "Moskov",
+      "items": [
+        {
+          "id": "Moskov_6",
+          "name": "Blood Spear",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/cc/Hero318-portrait.png/revision/latest?cb=20220525165006",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/moskov%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Moskov_1",
+          "name": "Decapitator",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/ae/Hero317-portrait.png/revision/latest?cb=20220525165005",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/moskov%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Moskov_4",
+          "name": "Javelin Champion",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/65/Hero315-portrait.png/revision/latest?cb=20220525165001",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/moskov%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Moskov_2",
+          "name": "Spear of Bone Dragon",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/73/Hero312-portrait.png/revision/latest?cb=20240114104739",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/moskov%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Moskov_5",
+          "name": "Violet Spear",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/c2/Hero103110-portrait.png/revision/latest?cb=20230316133752",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/moskov%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Moskov_3",
+          "name": "Yasha",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/97/Hero314-portrait.png/revision/latest?cb=20220525165000",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-K-L-M@main/moskov%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "nana",
+      "name": "Nana",
+      "items": [
+        {
+          "id": "Nana_1",
+          "name": "Clockwork Maid",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/5c/Hero052-portrait.png/revision/latest?cb=20220525164404",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-N-O-P@main/nana%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Nana_3",
+          "name": "Graveyard Party",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/64/Hero053-portrait.png/revision/latest?cb=20220525164405",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-N-O-P@main/nana%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Nana_2",
+          "name": "Slumber Party",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/4/41/Hero054-portrait.png/revision/latest?cb=20220525164406",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-N-O-P@main/nana%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "natan",
+      "name": "Natan",
+      "items": [
+        {
+          "id": "Natan_3",
+          "name": "Captain Chrono",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/62/Hero1074-portrait.png/revision/latest?cb=20220628180007",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-N-O-P@main/natan%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Natan_1",
+          "name": "Chaos Hunter",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/8d/Hero1073-portrait.png/revision/latest?cb=20220525170444",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-N-O-P@main/natan%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Natan_2",
+          "name": "Time Wielder",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d8/Hero1072-portrait.png/revision/latest?cb=20220525170443",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-N-O-P@main/natan%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "nolan",
+      "name": "Nolan",
+      "items": [
+        {
+          "id": "Nolan_2",
+          "name": "Fashion Mogul",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/c0/Hero1223-portrait.png/revision/latest?cb=20240502082224",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/missnapokita/Nov2024fix/main/nolan%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Nolan_1",
+          "name": "Voidwalker",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e7/Hero1222-portrait.png/revision/latest?cb=20231227085831",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/injector-origin/mobile-legends-script@main/assets/scripts/hero/122/122.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "novaria",
+      "name": "Novaria",
+      "items": [
+        {
+          "id": "Novaria_2",
+          "name": "Dark Star",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/69/Hero1192-portrait.png/revision/latest?cb=20240129072018",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/MAGE-SHIROTOOLS@main/NOVARIA%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Novaria_1",
+          "name": "Sugar Glaze",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/24/Hero1194-portrait.png/revision/latest?cb=20240923124141",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/MAGE-SHIROTOOLS@main/NOVARIA%20BACKUP.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "obsidia",
+      "name": "Obsidia",
+      "items": [
+        {
+          "id": "Obsidia_1",
+          "name": "Undying Remnants",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/72/Hero1302-portrait.png/revision/latest/scale-to-width-down/150?cb=20250629033055",
+          "background_url": "",
+          "archive_url": "https://github.com/azizboy2007/KAIZERUSDSKTOP2026/raw/main/F1%20OBSIDIA%20STARLIGHT.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "paquito",
+      "name": "Paquito",
+      "items": [
+        {
+          "id": "Paquito_1",
+          "name": "Death Blow",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/68/Hero1032-portrait.png/revision/latest?cb=20220525170358",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-N-O-P@main/paquito%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Paquito_3",
+          "name": "Fist of Light",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/94/Hero1036-portrait.png/revision/latest?cb=20221216103142",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-N-O-P@main/paquito%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Paquito_4",
+          "name": "Fulgent Punch",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f9/Hero1035-portrait.png/revision/latest?cb=20220525170401",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-N-O-P@main/paquito%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Paquito_5",
+          "name": "Manny Pacquiao",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b7/Hero1033-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525170358",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June2024-N-O-P/raw/main/paquito%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Paquito_2",
+          "name": "Underground Boxer",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f9/Hero1034-portrait.png/revision/latest?cb=20220525170359",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-N-O-P@main/paquito%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "pharsa",
+      "name": "Pharsa",
+      "items": [
+        {
+          "id": "Pharsa_4",
+          "name": "Enchanting Witch",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/67/Hero525-portrait.png/revision/latest?cb=20220525165344",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/rahasia55/AG-BACKUP2/master/backup%20pharsa.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Pharsa_3",
+          "name": "Indigo Aviatrix",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/16/Hero524-portrait.png/revision/latest?cb=20220525165343",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/rahasia55/AG-BACKUP2/master/backup%20pharsa.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Pharsa_7",
+          "name": "Neon Shingetsu",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/2a/Hero105210-portrait.png/revision/latest?cb=20230917045337",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/MageD@main/pharsa_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Pharsa_2",
+          "name": "Peafowl's Dance",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d7/Hero523-portrait.png/revision/latest?cb=20220525165342",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/rahasia55/AG-BACKUP2/master/backup%20pharsa.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Pharsa_5",
+          "name": "Peony Bloom",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f6/Hero528-portrait.png/revision/latest?cb=20220525165347",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/rahasia55/AG-BACKUP2/master/backup%20pharsa.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Pharsa_6",
+          "name": "Samba Muse",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/12/Hero527-portrait.png/revision/latest?cb=20220525165346",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/MageD@main/pharsa_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Pharsa_1",
+          "name": "Wings of Heaven",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/c2/Hero522-portrait.png/revision/latest?cb=20220525165341",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/rahasia55/AG-BACKUP2/master/backup%20pharsa.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "roger",
+      "name": "Roger",
+      "items": [
+        {
+          "id": "Roger_2",
+          "name": "Anubis",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/08/Hero394-portrait.png/revision/latest?cb=20220525165133",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/roger%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Roger_1",
+          "name": "Dark Gent",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a9/Hero392-portrait.png/revision/latest?cb=20220525165131",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/roger%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "items": [
+        {
+          "id": "Ruby_1",
+          "name": "Cat Girl",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/8b/Hero292-portrait.png/revision/latest?cb=20220525164933",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/ruby%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Ruby_3",
+          "name": "Edelweiss",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/32/Hero294-portrait.png/revision/latest?cb=20220525164936",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/ruby%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Ruby_2",
+          "name": "Hidden Orchid Butterfly",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/13/Hero293-portrait.png/revision/latest?cb=20220525164934",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/ruby%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Ruby_4",
+          "name": "Pirate Parrot",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/9e/Hero296-portrait.png/revision/latest?cb=20220525164937",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/ruby%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "saber",
+      "name": "Saber",
+      "items": [
+        {
+          "id": "Saber_4",
+          "name": "Force Warrior",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/22/Hero033-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525164328",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June2024-R-S-T/raw/main/saber%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Saber_1",
+          "name": "Fullmetal Ronin",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/20/Hero035-portrait.png/revision/latest?cb=20220525164330",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/saber%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Saber_2",
+          "name": "Golden Flash",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/99/Hero032-portrait.png/revision/latest?cb=20220525164327",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/saber%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Saber_3",
+          "name": "Iron Hound",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/74/Hero039-portrait.png/revision/latest/scale-to-width-down/150?cb=20221216103121",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June2024-R-S-T/raw/main/saber%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "selena",
+      "name": "Selena",
+      "items": [
+        {
+          "id": "Selena_3",
+          "name": "Double Identity",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/3f/Hero635-portrait.png/revision/latest?cb=20220525165606",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/selena%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Selena_1",
+          "name": "Gothic Curse",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/92/Hero637-portrait.png/revision/latest?cb=20220525165608",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/selena%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Selena_4",
+          "name": "S.T.U.N. Selena",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/cc/Hero638-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525165609",
+          "background_url": "",
+          "archive_url": "https://github.com/Maharlikoders/Mobile-Legends-Script/raw/main/Selena/Selena%20Default/Selena%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Selena_2",
+          "name": "Wasp Queen",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b6/Hero632-portrait.png/revision/latest?cb=20220525165603",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/selena%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "silvanna",
+      "name": "Silvanna",
+      "items": [
+        {
+          "id": "Silvanna_2",
+          "name": "Future Cop",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/84/Hero906-portrait.png/revision/latest?cb=20220525170147",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/silvana%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Silvanna_1",
+          "name": "Hallowed Lance",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/51/Hero902-portrait.png/revision/latest?cb=20220525170143",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/silvana%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "sun",
+      "name": "Sun",
+      "items": [
+        {
+          "id": "Sun_1",
+          "name": "Battle Buddha",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/0a/Hero272-portrait.png/revision/latest?cb=20240131101410",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/sun%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Sun_3",
+          "name": "Celestial Outlaw",
+          "tag": "Season",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/69/Hero276-portrait.png/revision/latest/scale-to-width-down/150?cb=20240418090305",
+          "background_url": "",
+          "archive_url": "https://github.com/Maharlikoders/Mobile-Legends-Script/raw/main/Sun/Sun%20Default/Sun%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Sun_4",
+          "name": "Simian Curse",
+          "tag": "Starlight",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/03/Hero275-portrait.png/revision/latest/scale-to-width-down/150?cb=20220525164905",
+          "background_url": "",
+          "archive_url": "https://github.com/Maharlikoders/Mobile-Legends-Script/raw/main/Sun/Sun%20Default/Sun%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Sun_2",
+          "name": "Street Legend",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/c5/Hero274-portrait.png/revision/latest?cb=20240121135455",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/sun%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "suyou",
+      "name": "Suyou",
+      "items": [
+        {
+          "id": "Suyou_1",
+          "name": "Venerated Vigilance",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/32/Hero1262-portrait.png/revision/latest?cb=20241002022300",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/azizboy2007/ZongHubSCRIPT@main/F15%20Suyou%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "terizla",
+      "name": "Terizla",
+      "items": [
+        {
+          "id": "Terizla_1",
+          "name": "Abyss Guard",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d1/Hero822-portrait.png/revision/latest?cb=20220525165943",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/terizla%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "thamuz",
+      "name": "Thamuz",
+      "items": [
+        {
+          "id": "Thamuz_2",
+          "name": "Abyssal Reaper",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/3f/Hero724-portrait.png/revision/latest?cb=20220525165749",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/thamuz%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Thamuz_3",
+          "name": "Liquid Fire",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/3f/Hero723-portrait.png/revision/latest?cb=20220525165749",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/thamuz%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Thamuz_1",
+          "name": "Lord of Wraith",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/bc/Hero722-portrait.png/revision/latest?cb=20220525165748",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-R-S-T@main/thamuz%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "tigreal",
+      "name": "Tigreal",
+      "items": [
+        {
+          "id": "Tigreal_1",
+          "name": "Dark Guardian",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/9e/Hero062-portrait.png/revision/latest?cb=20220525164420",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/rahasia55/AG-BACKUP2/master/backup%20tigreal.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "vale",
+      "name": "Vale",
+      "items": [
+        {
+          "id": "Vale_2",
+          "name": "Blizzard Storm",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/bd/Hero663-portrait.png/revision/latest?cb=20220525165647",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/MageD@main/vale_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Vale_1",
+          "name": "Cerulean Winds",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a2/Vale_%28Cerulean_Winds%29.jpg/revision/latest?cb=20211010164949",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/MageD@main/vale_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Vale_3",
+          "name": "Kannagi",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/57/Hero664-portrait.png/revision/latest?cb=20220525165648",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/MageD@main/vale_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Vale_4",
+          "name": "Soaring Devata",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/9/90/Hero665-portrait.png/revision/latest?cb=20220525165649",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/MageD@main/vale_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "valentina",
+      "name": "Valentina",
+      "items": [
+        {
+          "id": "Valentina_1",
+          "name": "Twilight Charmer",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/fd/Hero1102-portrait.png/revision/latest?cb=20220525170523",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/rahasia55/AG-BACKUP2@master/backup%20valentina.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "valir",
+      "name": "Valir",
+      "items": [
+        {
+          "id": "Valir_2",
+          "name": "Dictator",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/cb/Hero574-portrait.png/revision/latest?cb=20220525165459",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/rahasia55/AG-BACKUP2@master/backup%20valir.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Valir_1",
+          "name": "Pale Flame",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/0d/Hero572-portrait.png/revision/latest?cb=20220525165457",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/rahasia55/AG-BACKUP2@master/backup%20valir.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "vexana",
+      "name": "Vexana",
+      "items": [
+        {
+          "id": "Vexana_2",
+          "name": "Cursed Shackle",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/c/c2/Hero384-portrait.png/revision/latest?cb=20220604034152",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/rahasia55/AG-BACKUP2@master/backup%20vexana.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Vexana_1",
+          "name": "Lucent Beacon",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/3e/Hero382-portrait.png/revision/latest?cb=20220714134500",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/rahasia55/AG-BACKUP2@master/backup%20vexana.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "wanwan",
+      "name": "Wanwan",
+      "items": [
+        {
+          "id": "Wanwan_1",
+          "name": "Darting Star",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/0d/Hero892-portrait.png/revision/latest?cb=20220525170126",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/rahasia55/AG-BACKUP2/master/backup%20wanwan.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Wanwan_4",
+          "name": "E-Girl",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/82/Hero896-portrait.png/revision/latest?cb=20220525170131",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Mexi23/Mm@main/wan_def_backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Wanwan_2",
+          "name": "Shoujo Commander",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/1/1c/Hero893-portrait.png/revision/latest?cb=20220525170127",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/rahasia55/AG-BACKUP2/master/backup%20wanwan.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Wanwan_3",
+          "name": "Teen Pop",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/2/2d/Hero894-portrait.png/revision/latest?cb=20220525170128",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/rahasia55/AG-BACKUP2/master/backup%20wanwan.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "x-borg",
+      "name": "X.Borg",
+      "items": [
+        {
+          "id": "X.Borg_1",
+          "name": "Blue Storm",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/6/69/Hero832-portrait.png/revision/latest?cb=20220525165957",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/rahasia55/AG-BACKUP2/master/backup%20xborg.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "X.Borg_2",
+          "name": "Moto Drifter",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/ac/Hero833-portrait.png/revision/latest?cb=20220525165958",
+          "background_url": "",
+          "archive_url": "https://raw.githubusercontent.com/rahasia55/AG-BACKUP2/master/backup%20xborg.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "xavier",
+      "name": "Xavier",
+      "items": [
+        {
+          "id": "Xavier_2",
+          "name": "Hardlight Artificer",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/7/7c/Hero1154-portrait.png/revision/latest?cb=20241024133422",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Xavier/Xavier%20Starlight/Xavier%20Starlight%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Xavier_1",
+          "name": "Verdict of Light",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/5f/Hero1152-portrait.png/revision/latest?cb=20220525170636",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/Maharlikoders/Mobile-Legends-Script@main/Xavier/Xavier%20Basic/Xavier%20Basic%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "yi-sun-shin",
+      "name": "Yi Sun-Shin",
+      "items": [
+        {
+          "id": "Yi Sun-Shin_2",
+          "name": "Apocalypse Agent",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/5/58/Hero303-portrait.png/revision/latest?cb=20220525164950",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-W-X-Y@main/yss%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Yi Sun-Shin_4",
+          "name": "Azure Sentry",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/3b/Hero306-portrait.png/revision/latest?cb=20220525164954",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-W-X-Y@main/yss%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Yi Sun-Shin_5",
+          "name": "Fleet Warden",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/8a/Hero307-portrait.png/revision/latest?cb=20220628180302",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-W-X-Y@main/yss%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Yi Sun-Shin_1",
+          "name": "Major General",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/00/Hero302-portrait.png/revision/latest?cb=20220525164949",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-W-X-Y@main/yss%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Yi Sun-Shin_3",
+          "name": "Roguish Ranger",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b4/Hero304-portrait.png/revision/latest?cb=20220525164951",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-W-X-Y@main/yss%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Yi Sun-Shin_6",
+          "name": "Surging Torrent",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d2/Hero308-portrait.png/revision/latest/scale-to-width-down/150?cb=20240114092145",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June2024-W-X-Y/raw/main/yss%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Yi Sun-Shin_7",
+          "name": "Wavebreaker",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/ac/Hero309-portrait.png/revision/latest/scale-to-width-down/150?cb=20260603005757",
+          "background_url": "",
+          "archive_url": "https://github.com/missnapokita/June2024-W-X-Y/raw/main/yss%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "yin",
+      "name": "Yin",
+      "items": [
+        {
+          "id": "Yin_3",
+          "name": "Eternal Guardian",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/34/Hero1135-portrait.png/revision/latest?cb=20230623125844",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-W-X-Y@main/yin%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Yin_2",
+          "name": "Fists of Valor",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a8/Hero1132-portrait.png/revision/latest?cb=20240619154300",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-W-X-Y@main/yin%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Yin_1",
+          "name": "M-World Yin",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e7/Hero1133-portrait.png/revision/latest?cb=20220525170605",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-W-X-Y@main/yin%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "yu-zhong",
+      "name": "Yu Zhong",
+      "items": [
+        {
+          "id": "Yu Zhong_2",
+          "name": "Biohazard",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/8/82/Hero953-portrait.png/revision/latest?cb=20220525170238",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-ad-ons@main/yuzhong%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Yu Zhong_1",
+          "name": "Emerald Dragon",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/3/3e/Hero952-portrait.png/revision/latest?cb=20220525170237",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/missnapokita/June2024-ad-ons@main/yuzhong%20backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "zilong",
+      "name": "Zilong",
+      "items": [
+        {
+          "id": "Zilong_1",
+          "name": "Blazing Lancer",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e9/Hero165-portrait.png/revision/latest?cb=20220525164648",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/JhoweeMylab/Fighter-Backup@main/Zilong%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Zilong_4",
+          "name": "Christmas Carnival - Zilong",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f2/Hero167-portrait.png/revision/latest?cb=20220525164650",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/JhoweeMylab/Fighter-Backup@main/Zilong%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Zilong_2",
+          "name": "Elite Warrior",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/0/0e/Hero162-portrait.png/revision/latest?cb=20220525164645",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/JhoweeMylab/Fighter-Backup@main/Zilong%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        },
+        {
+          "id": "Zilong_3",
+          "name": "Loyal Spear",
+          "tag": "no",
+          "image_url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f1/Hero168-portrait.png/revision/latest?cb=20220525164652",
+          "background_url": "",
+          "archive_url": "https://cdn.jsdelivr.net/gh/JhoweeMylab/Fighter-Backup@main/Zilong%20Backup.zip",
+          "sha256": "",
+          "enabled": true
+        }
+      ]
+    }
+  ]
+}
