@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "engine_version": 1,
+  "catalog_url": "https://raw.githubusercontent.com/tine0521/Apex/main/apex_catalog.json",
+  "max_archive_bytes": 1073741824,
+  "max_archive_entries": 4096,
+  "supported_packages": [
+    {"name":"MLBB Global", "package":"com.mobile.legends"},
+    {"name":"MLBB US", "package":"com.mobile.legends.usa"},
+    {"name":"MLBB Xiaomi", "package":"com.mobilelegends.mi"},
+    {"name":"MLBB India", "package":"com.mobiin.gp"},
+    {"name":"MLBB Vietnam", "package":"com.vng.mlbbvn"}
+  ]
+}

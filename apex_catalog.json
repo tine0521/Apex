@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "version": "local-1",
+  "updated": "2026-12-03",
+  "heroes": [
+    {
+      "id": "3",
+      "name": "Saber",
+      "role": "Assassin",
+      "skins": [
+        {"id":"1031", "name":"Original slot", "tag":"Default", "archive_url":"", "sha256":"", "adapt_ids":false},
+        {"id":"1034", "name":"Replacement slot", "tag":"Featured", "archive_url":"", "sha256":"", "adapt_ids":true}
+      ]
+    },
+    {
+      "id": "17",
+      "name": "Fanny",
+      "role": "Assassin",
+      "skins": [
+        {"id":"1701", "name":"Original slot", "tag":"Default", "archive_url":"", "sha256":"", "adapt_ids":false},
+        {"id":"1709", "name":"Featured replacement", "tag":"Epic", "archive_url":"", "sha256":"", "adapt_ids":true}
+      ]
+    },
+    {
+      "id": "26",
+      "name": "Chou",
+      "role": "Fighter",
+      "skins": [
+        {"id":"2601", "name":"Original slot", "tag":"Default", "archive_url":"", "sha256":"", "adapt_ids":false},
+        {"id":"2609", "name":"Featured replacement", "tag":"Collaboration", "archive_url":"", "sha256":"", "adapt_ids":true}
+      ]
+    },
+    {
+      "id": "25",
+      "name": "Kagura",
+      "role": "Mage",
+      "skins": [
+        {"id":"2501", "name":"Original slot", "tag":"Default", "archive_url":"", "sha256":"", "adapt_ids":false},
+        {"id":"2509", "name":"Featured replacement", "tag":"Special", "archive_url":"", "sha256":"", "adapt_ids":true}
+      ]
+    },
+    {
+      "id": "35",
+      "name": "Gusion",
+      "role": "Assassin",
+      "skins": [
+        {"id":"3501", "name":"Original slot", "tag":"Default", "archive_url":"", "sha256":"", "adapt_ids":false},
+        {"id":"3509", "name":"Featured replacement", "tag":"Collaboration", "archive_url":"", "sha256":"", "adapt_ids":true}
+      ]
+    }
+  ]
+}
