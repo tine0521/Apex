@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": "public-data-2026.12.05-engine14",
+  "version": "public-data-2026.12.05-engine15",
   "updated": "2026-12-05",
   "mode": "prepared_archives",
   "notes": "Prepared ZIP entries install directly; adapt_ids stays false. Unknown extra fields are ignored by older ApeX builds.",
